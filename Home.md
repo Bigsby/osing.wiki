@@ -16,5 +16,4 @@ I've always been interested in how things work and, when working as a developer,
 ## [1.1 - Empty boot sector](1.1%20Empty%20Boot%20Sector)
 ### [1.1.1 - No Magic](1.1%20Empty%20Boot%20Sector#111-no-magic)
 ### [1.1.2 - Bootable Sector](1.1%20Empty%20Boot%20Sector#112-bootable-sector)
-
-
+## [1.2 - Something Boot Sector](1.2%20Something%20Boot%20Sector)
