@@ -11,10 +11,9 @@ I've always been interested in how things work and, when working as a developer,
 ### [0.2.3 - Units & Conventions & Notation](0.2%20Computing%20Basics#023-units--conventions--notation)
 
 
-## 1.0 - Before the Light
-### 1.0.1 - Let there be light
-## 1.1 - Empty boot sector
-### 1.1.1 - No magic
-### 1.1.2 - Bootable sector
+## [1.0 - Before the Light](1.0%20Before%20the%20Light)
+## [1.1 - Empty boot sector](1.1%20Empty%20Boot%20Sector)
+### [1.1.1 - No Magic](1.1%20Empty%20Boot%20Sector#111-no-magic)
+### [1.1.2 - Bootable Sector](1.1%20Empty%20Boot%20Sector#112-bootable-sector)
 
 
