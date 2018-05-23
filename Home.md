@@ -2,6 +2,7 @@
 
 I've always been interested in how things work and, when working as a developer, what is done for me, that "simplifies" my job, by tools and frameworks. Here I'll share findings and tests in the process of understanding the whole kernel (Operating System) business.
 
+## The Story
 
 ## [0.0 - Intro](0.0%20Intro)
 ## [0.1 - The Tools](0.1%20The%20Tools)
