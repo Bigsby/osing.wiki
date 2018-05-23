@@ -11,11 +11,11 @@ I've always been interested in how things work and, when working as a developer,
 
 [0.2 - Computing Basics](0.2%20Computing%20Basics)
 
-[0.2.1 - Base 2](0.2%20Computing%20Basics#021-base-2)
+   [0.2.1 - Base 2](0.2%20Computing%20Basics#021-base-2)
 
-[0.2.2 - Physics](0.2%20Computing%20Basics#022-physics)
+   [0.2.2 - Physics](0.2%20Computing%20Basics#022-physics)
 
-[0.2.3 - Units,Conventions](0.2%20Computing%20Basics#023-units--conventions--notation)
+   [0.2.3 - Units & Conventions & Notation](0.2%20Computing%20Basics#023-units--conventions--notation)
 
 
 1.0 - Before the Light
