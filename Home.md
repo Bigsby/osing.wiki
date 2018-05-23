@@ -3,29 +3,18 @@
 I've always been interested in how things work and, when working as a developer, what is done for me, that "simplifies" my job, by tools and frameworks. Here I'll share findings and tests in the process of understanding the whole kernel (Operating System) business.
 
 
-[0.0 - Intro](0.0%20Intro)
+## [0.0 - Intro](0.0%20Intro)
+## [0.1 - The Tools](0.1%20The%20Tools)
+## [0.2 - Computing Basics](0.2%20Computing%20Basics)
+### [0.2.1 - Base 2](0.2%20Computing%20Basics#021-base-2)
+### [0.2.2 - Physics](0.2%20Computing%20Basics#022-physics)
+### [0.2.3 - Units & Conventions & Notation](0.2%20Computing%20Basics#023-units--conventions--notation)
 
 
-[0.1 - The Tools](0.1%20The%20Tools)
-
-
-[0.2 - Computing Basics](0.2%20Computing%20Basics)
-
-   [0.2.1 - Base 2](0.2%20Computing%20Basics#021-base-2)
-
-   [0.2.2 - Physics](0.2%20Computing%20Basics#022-physics)
-
-   [0.2.3 - Units & Conventions & Notation](0.2%20Computing%20Basics#023-units--conventions--notation)
-
-
-1.0 - Before the Light
-
-    1.0.1 - Let there be light
-
-1.1 - Empty boot sector
-
-    1.1.1 - No magic
-
-    1.1.2 - Bootable sector
+## 1.0 - Before the Light
+### 1.0.1 - Let there be light
+## 1.1 - Empty boot sector
+### 1.1.1 - No magic
+### 1.1.2 - Bootable sector
 
 
